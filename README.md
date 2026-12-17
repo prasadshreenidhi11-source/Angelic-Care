@@ -1,17 +1,41 @@
-# React + Vite
+# Angelic Care: NDIS Provider Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Helping people live independently with dignity.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://angelic-care-six.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+<img width="1817" height="1002" alt="Angelic Care: NDIS Provider Website hero section" src="https://github.com/user-attachments/assets/4daed5c6-fc25-4cf4-9d06-12066f601bd7" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the ESLint configuration
+A welcoming home page for a registered NDIS provider.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-<img width="1817" height="1002" alt="image" src="https://github.com/user-attachments/assets/4daed5c6-fc25-4cf4-9d06-12066f601bd7" />
+## Features
+
+- Hero and About sections
+- Services overview
+- Why Choose Us
+- Where To Start guidance for new participants
+
+## Tech stack
+
+React · Vite · CSS
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/Angelic-Care.git
+cd Angelic-Care
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
